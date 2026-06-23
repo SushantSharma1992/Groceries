@@ -1,0 +1,34 @@
+{
+  "pkg": "groceries",
+  "projectId": "44cf743b-0f2a-41de-9cf5-e30c9c65cd72",
+  "globalName": "Groceries",
+  "shape": "package",
+  "entry": ".design-sync/.cache/entry.mjs",
+  "buildCmd": "node .design-sync/build.mjs",
+  "componentSrcMap": {
+    "Button": "src/Components/Button.js",
+    "Adder": "src/Components/Adder.js",
+    "Subtractor": "src/Components/Subtractor.js",
+    "ItemQuantityChanger": "src/Components/ItemQuantityChanger.js",
+    "Delete": "src/Components/Delete.js",
+    "Item": "src/Components/Item.js",
+    "Rates": "src/Components/Rates.js",
+    "RatesList": "src/Components/RatesList.js",
+    "OptionItem": "src/Components/OptionItem.js",
+    "SearchResults": "src/Components/SearchResults.js"
+  },
+  "dtsPropsFor": {
+    "Button": "onClick?: () => void; children?: React.ReactNode;",
+    "Adder": "onClick?: () => void;",
+    "Subtractor": "onClick?: () => void;",
+    "ItemQuantityChanger": "increment?: () => void; decrement?: () => void;",
+    "Delete": "deleteFunc?: () => void;",
+    "Item": "editItem?: () => void; deleteItem?: () => void; children?: React.ReactNode;",
+    "Rates": "item: { weight: number; unit: string; rates: { quantity: number; price: number }[] }; quantity: number;",
+    "RatesList": "item: { weight: number; unit: string; rates: { quantity: number; price: number }[] };",
+    "OptionItem": "description?: string; image?: React.ReactNode; onClick?: () => void; hiddenElement?: React.ReactNode;",
+    "SearchResults": "items: { item: { id: number; brand: string; name: string; weight: number; unit: string } }[]; onClickAction?: (item: unknown) => void;"
+  },
+  "cssEntry": ".design-sync/.cache/styles.css",
+  "readmeHeader": ".design-sync/conventions.md"
+}
